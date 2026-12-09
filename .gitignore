@@ -1,0 +1,17 @@
+# 비밀 정보 (API 키)
+.streamlit/secrets.toml
+.env
+
+# 비공개 자료 (과제 안내 PDF 등)
+_private/
+
+# 파이썬 부산물
+__pycache__/
+.pytest_cache/
+.venv/
+
+# 보고서 초안 · 기록 (보고서는 PDF로 LMS에 제출, GitHub에는 올리지 않음)
+report/
+
+# 내 컴퓨터용 실행 설정 (Claude Code)
+.claude/
